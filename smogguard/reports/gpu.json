@@ -1,0 +1,25 @@
+{
+  "os": "Windows-11-10.0.26300-SP0",
+  "cpu": "AMD Ryzen 7 7445HS w/ Radeon 740M Graphics",
+  "threads": 12,
+  "ram": 16357158912,
+  "available": 3535773696,
+  "disk_free": 268113371136,
+  "python": "3.13.12 (tags/v3.13.12:1cbe481, Feb  3 2026, 18:22:25) [MSC v.1944 64 bit (AMD64)]",
+  "torch": "2.11.0+cu128",
+  "cuda": "12.8",
+  "available_cuda": true,
+  "driver": "610.91",
+  "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "vram": 6438780928,
+  "matmul": 1024.0,
+  "xgboost": {
+    "device": "GPU",
+    "seconds": 0.3428501000016695
+  },
+  "catboost": {
+    "device": "GPU",
+    "seconds": 0.4393880999996327
+  },
+  "memory": "115 MiB"
+}

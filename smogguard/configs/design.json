@@ -1,0 +1,7 @@
+﻿{
+ "issue":"00:00 Asia/Karachi","target":"[D,D+24h) by recorded timestamp, >=18 valid hourly means","event_gt":150,
+ "test_start":"2025-11-01","fold_edges":["2024-11-01","2025-03-01","2025-07-01","2025-11-01"],"seed":4050,
+ "targets":{"r2":[0.75,0.85],"mae":[30,20],"rmse":[40,30],"skill":[0.1,0.2],"accuracy":[0.85,0.9],"precision":[0.8,0.85],"recall":[0.85,0.9],"f1":[0.82,0.87],"balanced":[0.8,0.85],"roc_auc":[0.85,0.9]},
+ "stations":{"6135351":["GCU Lahore","PAQI AirVisual via Hawanama, air sensor","CC BY 4.0"],"8664":["US Diplomatic Post","StateAir government monitor, reference grade","License unconfirmed"],"1894641":["Clarity Lahore","Clarity Sensor, air sensor","CC0 1.0"],"4515157":["Barki","AirGradient O-1PST, air sensor","CC BY 4.0"],"6125629":["ARC Lahore","Urban Unit AirGradient O-1PST, air sensor","CC BY 4.0"]}
+}
+

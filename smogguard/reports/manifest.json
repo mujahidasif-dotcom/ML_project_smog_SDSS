@@ -1,0 +1,80 @@
+﻿[
+  [
+    "OpenAQ",
+    "Ground PM2.5 • µg/m³ • station observations, PKT",
+    "https://docs.openaq.org/aws/about",
+    "Station-specific licenses in audit.csv. Source objects and timestamps in openAQ.jsonl."
+  ],
+  [
+    "ERA5 via Open-Meteo",
+    "Hourly reanalysis • 0.25° • D−8",
+    "https://open-meteo.com/en/docs/historical-weather-api",
+    "Copernicus / Open-Meteo CC BY 4.0. Hourly units in raw JSON."
+  ],
+  [
+    "GFS via Open-Meteo",
+    "Archived hourly forecast • global 0.25° • 48 h lead per valid hour",
+    "https://open-meteo.com/en/docs/previous-runs-api",
+    "NOAA / Open-Meteo CC BY 4.0. Global GFS rolling archive."
+  ],
+  [
+    "CAMS global via Open-Meteo",
+    "0.4° model • 3-hourly source delivered hourly • D−3",
+    "https://open-meteo.com/en/docs/air-quality-api",
+    "Copernicus Atmosphere Monitoring Service / Open-Meteo CC BY 4.0. Supplementary only."
+  ],
+  [
+    "NASA FIRMS",
+    "S-NPP VIIRS • 375 m detections • FRP in MW • Pakistan and India",
+    "https://firms.modaps.eosdis.nasa.gov/",
+    "NASA EOSDIS LANCE FIRMS open data. Acquisition UTC converted to PKT. NOAA-20 recent feed separate."
+  ],
+  [
+    "geoBoundaries gbOpen",
+    "Pakistan ADM2 • district polygons • 2019",
+    "https://www.geoboundaries.org/api/current/gbOpen/PAK/ADM2/",
+    "Public domain per source metadata. Generalized geometry."
+  ],
+  [
+    "WorldPop",
+    "2020 modeled population • people per 30 arcsec cell",
+    "https://data.worldpop.org/GIS/Population/Global_2000_2020_1km/2020/PAK/",
+    "WorldPop, University of Southampton, CC BY 4.0. 1 km aggregated unconstrained product."
+  ],
+  [
+    "OpenStreetMap",
+    "Geofabrik Pakistan • vector features with variable completeness",
+    "https://download.geofabrik.de/asia/pakistan.html",
+    "© OpenStreetMap contributors, ODbL 1.0."
+  ],
+  [
+    "ESA WorldCover",
+    "2021 v200 • 10 m categorical land cover",
+    "https://esa-worldcover.org/",
+    "© ESA WorldCover project 2021, CC BY 4.0."
+  ],
+  [
+    "EDGAR v8.1",
+    "2022 PM2.5 inventory • tonnes per 0.1° grid location per year",
+    "https://edgar.jrc.ec.europa.eu/dataset_ap81",
+    "European Commission JRC, EDGAR v8.1 FT2022 AP, 2024. EC reuse terms and attribution."
+  ],
+  [
+    "The Urban Unit",
+    "Lahore sectoral inventory • 2023 report only",
+    "https://urbanunit.gov.pk/Download/publications/Files/8/2023/Emission%20Inventory%20of%20Lahore%202023.pdf",
+    "Public report. Redistribution rights unconfirmed."
+  ],
+  [
+    "Punjab EPA",
+    "No verified station-level historical export obtained",
+    "https://aqi.punjab.gov.pk/support",
+    "Excluded from training."
+  ],
+  [
+    "MAIAC and Sentinel-5P",
+    "Earth Engine authentication unavailable",
+    "https://developers.google.com/earth-engine/datasets/catalog/MODIS_061_MCD19A2_GRANULES",
+    "Excluded. No imputed satellite observations."
+  ]
+]

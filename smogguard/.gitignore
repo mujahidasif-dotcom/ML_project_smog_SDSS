@@ -1,0 +1,17 @@
+﻿.venv/
+.env
+__pycache__/
+*.pyc
+node_modules/
+dist/
+data/
+artifacts/
+*.log
+.pytest_cache/
+*.pem
+*.key
+.ruff_cache/
+frontend/test-results/
+reports/*.pid
+*.whl
+*.pem

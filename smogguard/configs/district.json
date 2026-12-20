@@ -1,0 +1,13 @@
+﻿{
+ "snapshot": "2026-12-21",
+ "temporal_test_start":"2026-10-01",
+ "development_windows":[["2026-01-15","2026-03-01"],["2026-07-01","2026-09-26"]],
+ "seed":4050,
+ "grid_m":5000,
+ "coverage_radius_m":3000,
+ "extrapolation_warning_m":10000,
+ "event_gt":150,
+ "rule":"Select lowest pooled forward MAE on development windows. Each outer LOSO site is excluded from all fitting, interval estimation and selection for that fold. Evaluate selected models once in October through December.",
+ "candidate_families":["CAMS D-3 carry","RandomForest","XGBoost","CatBoost","CatBoost weather only"],
+ "features":"No ground features. Training on new in-district AirVisual sites only. Operational ERA5 D-8, archived GFS t-48h, CAMS D-3, calendar, WorldCover 2021 and EDGAR 2022. Current OSM features and dated FIRMS windows are context only."
+}
